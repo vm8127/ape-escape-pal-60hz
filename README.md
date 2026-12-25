@@ -33,7 +33,7 @@ Save states are different: start the game fresh and load from the memory card in
 - Turning the patch on or off takes effect after the game is restarted or reset.
 - Best times set at 50Hz look about 17% faster than they really were at 60Hz. Use a separate memory card if you care about old records.
 - RetroAchievements hardcore mode blocks the patch.
-- It has only had a short play test so far, not a full playthrough.
+- It has been played from the start through Cryptic Relics with no problems, but not over a full playthrough yet.
 - It is only for SCES-01564, not the French, German, Italian or Spanish releases.
 
 No game files are included. You need your own copy of the game and a PS1 BIOS.

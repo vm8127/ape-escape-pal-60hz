@@ -10,6 +10,8 @@ The PAL version runs about 17% slower than the US one because most of the main g
 - Keeps the music at its normal tempo
 - Corrects the level timer, a 3-minute countdown and one timed sequence
 
+See [CHANGES.md](CHANGES.md) for exactly what was changed and why.
+
 ## How to use it
 
 1. Copy `SCES-01564.cht` into DuckStation's `patches` folder. On Windows that is usually `%LOCALAPPDATA%\DuckStation\patches`. Keep the filename.

@@ -108,6 +108,10 @@ Another separately loaded section moves through a series of steps on a fixed tim
 |---|---|---|
 | `80136914` | `2402026C` | `240202E8` |
 
+## The restart setting
+
+`RequiresRestart = true` is another DuckStation setting. It makes DuckStation wait for a restart or reset before turning the patch on or off, so the game never switches speed halfway through.
+
 ## Safety checks
 
 Lines starting with `AA` compare the game's memory with the original values first, and write nothing if they don't match. A few lines in the patch file have the same value on both sides. Those change nothing and only make that check stricter.

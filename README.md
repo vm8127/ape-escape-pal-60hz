@@ -15,7 +15,7 @@ See [CHANGES.md](CHANGES.md) for exactly what was changed and why.
 ## How to use it
 
 1. Copy `SCES-01564.cht` into DuckStation's `patches` folder. On Windows that is usually `%LOCALAPPDATA%\DuckStation\patches`. Keep the filename.
-2. Right-click the game, open **Properties > Patches** and tick **60Hz**.
+2. Right-click the game, open **Properties > Patches** and tick **60 Hz**.
 3. Leave **Frame Rate** on its default setting.
 4. Start the game fresh, not from a save state.
 
@@ -30,7 +30,7 @@ Save states are different: start the game fresh and load from the memory card in
 ## Known limits
 
 - **Turn it off for the skiing and boxing minigames**, then reset the game. Those were properly retuned for 50Hz and run about 20% too fast with the patch on.
-- Reset the game after turning the patch off.
+- Turning the patch on or off takes effect after the game is restarted or reset.
 - Best times set at 50Hz look about 17% faster than they really were at 60Hz. Use a separate memory card if you care about old records.
 - RetroAchievements hardcore mode blocks the patch.
 - It has only had a short play test so far, not a full playthrough.

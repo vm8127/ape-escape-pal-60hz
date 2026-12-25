@@ -1,0 +1,35 @@
+# Ape Escape (Europe) 60Hz patch for DuckStation
+
+Runs the European version of Ape Escape (PS1, **SCES-01564**) at 60Hz, at the same speed as the US version, without speeding up the music.
+
+The PAL version runs about 17% slower than the US one because most of the main game was never retuned for 50Hz. Simply forcing 60Hz fixes the speed but plays the music 20% too fast and breaks the timers. This patch fixes those too.
+
+## What it changes
+
+- Forces 60Hz timing and keeps the full PAL picture
+- Keeps the music at its normal tempo
+- Corrects the level timer, a 3-minute countdown and one timed sequence
+
+## How to use it
+
+1. Copy `SCES-01564.cht` into DuckStation's `patches` folder. On Windows that is usually `%LOCALAPPDATA%\DuckStation\patches`. Keep the filename.
+2. Right-click the game, open **Properties > Patches** and tick **60Hz**.
+3. Leave **Frame Rate** on its default setting.
+4. Start the game fresh, not from a save state.
+
+Made with DuckStation 0.1.13282. Older versions may not support it.
+
+## Known limits
+
+- **Turn it off for the skiing and boxing minigames**, then reset the game. Those were properly retuned for 50Hz and run about 20% too fast with the patch on.
+- Reset the game after turning the patch off.
+- Best times set at 50Hz display differently at 60Hz, so use a separate memory card.
+- RetroAchievements hardcore mode blocks the patch.
+- It has only had a short play test so far, not a full playthrough.
+- It is only for SCES-01564, not the French, German, Italian or Spanish releases.
+
+No game files are included. You need your own copy of the game and a PS1 BIOS.
+
+## License
+
+Free to use, share and change under the [MIT License](LICENSE). Please keep the credit and link back to https://github.com/vm8127/ape-escape-pal-60hz

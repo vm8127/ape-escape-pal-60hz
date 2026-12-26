@@ -123,7 +123,7 @@ Your disc image is never modified. The changes only exist in the emulator's memo
 - The new level timer code was run in a CPU emulator against the US version's code. All 19,210 test values gave the same digits.
 - The countdown maths was checked for every value from 0 to 10,800.
 - Each original value was checked against the European disc, and each matches in one place only.
-- The patch has been played from the start through Cryptic Relics with no problems. The rest of the game has not been played with it yet. The countdown and the timed sequence have not been checked in the game yet.
+- The whole game has been played through with the patch with no problems. The countdown and the timed sequence were not timed separately in the game.
 
 ## What is not changed
 

@@ -21,6 +21,8 @@ See [CHANGES.md](CHANGES.md) for exactly what was changed and why.
 
 Made with DuckStation 0.1.13282. Older versions may not support it.
 
+Tested over a full playthrough with no problems.
+
 ## Saves
 
 Memory card saves are 100% compatible with the unpatched game, in both directions. The patch doesn't touch the save system or the save format. Only best times look different, see below.
@@ -33,7 +35,6 @@ Save states are different: start the game fresh and load from the memory card in
 - Turning the patch on or off takes effect after the game is restarted or reset.
 - Best times set at 50Hz look about 17% faster than they really were at 60Hz. Use a separate memory card if you care about old records.
 - RetroAchievements hardcore mode blocks the patch.
-- It has been played from the start through Cryptic Relics with no problems, but not over a full playthrough yet.
 - It is only for SCES-01564, not the French, German, Italian or Spanish releases.
 
 No game files are included. You need your own copy of the game and a PS1 BIOS.
